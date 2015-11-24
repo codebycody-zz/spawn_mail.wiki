@@ -1,7 +1,7 @@
-# SpawnMail.py Wiki
+# spawn_mail.py Wiki
 
 ### About
-SpawnMail is a simple python program that is used to output a list of emails for various uses.
+Spawn mail is a simple python program that is used to output a list of emails for various uses.
 
 ### Version updates
 * 0.0.1
